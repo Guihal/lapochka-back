@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "votes",
+  "info": {
+    "singularName": "vote",
+    "pluralName": "votes",
+    "displayName": "Vote"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Time": {
+      "type": "datetime"
+    },
+    "taste": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::taste.taste",
+      "inversedBy": "votes"
+    }
+  }
+}

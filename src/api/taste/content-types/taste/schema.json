@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tastes",
+  "info": {
+    "singularName": "taste",
+    "pluralName": "tastes",
+    "displayName": "Taste"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name": {
+      "type": "string"
+    },
+    "VotesNumber": {
+      "type": "biginteger"
+    },
+    "votes": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::vote.vote",
+      "mappedBy": "taste"
+    }
+  }
+}
